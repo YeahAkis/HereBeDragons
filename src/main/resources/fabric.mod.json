@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "here_be_dragons",
+  "version": "${version}",
+  "name": "HereBeDragons",
+  "description": "Removes the annoying \"Experimental Settings\" backup screen",
+  "authors": ["Akis"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/here_be_dragons/icon.png",
+  "environment": "client",
+  "mixins": [
+    "here_be_dragons.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=${minecraft_version}"
+  }
+}
